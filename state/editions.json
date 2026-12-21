@@ -1395,5 +1395,55 @@
    "Littleton Conservation Trust",
    "Littleton Electric Light & Water"
   ]
+ },
+ {
+  "iso": "2026-W52",
+  "date": "2026-12-21",
+  "range_label": "December 21\u201327, 2026",
+  "headline": "A New School Takes Shape as Littleton Tends Its Roots",
+  "dek": "*From a landmark school building approval to a rodenticide ban and trails honoring a conservation legend, Littleton closed out the year by investing in its future and its land.*",
+  "lede": "The week before Christmas brought Littleton residents the kind of news that tends to outlast the holiday decorations: the Massachusetts School Building Authority approved the budget for the Shaker Lane School construction project, clearing a critical hurdle in the effort to replace a 64-year-old elementary building that has long outgrown its time. The Shaker Lane School Building Committee met earlier in the week to continue its work, and the School Committee's Policy Subcommittee was busy as well. It is the kind of civic momentum \u2014 patient, procedural, and consequential \u2014 that defines how a town like Littleton actually changes. Meanwhile, the schools themselves are drawing outside attention: Littleton Middle School has been nominated for a National Blue Ribbon award and named one of the top-performing schools in Massachusetts, while the high school earned separate state recognition and five students were honored for excellence in world languages.",
+  "sections": [
+   {
+    "kicker": "Building Tomorrow",
+    "body": "The MSBA budget approval for Shaker Lane School is the kind of milestone that rarely makes for a dramatic headline but matters enormously to everyone who will walk through those doors. Replacing a building that has stood for 64 years is not a small undertaking \u2014 financially, logistically, or emotionally \u2014 and the Building Committee's continued meetings signal that the real work of design, timeline, and community input is well underway. The Russell Street School Site Council also gathered this week, a reminder that even as the town plans new construction, the existing schools remain active, attentive communities. For families with young children in Littleton, this is the week to pay attention: the shape of their children's school years is quietly being decided in virtual meeting rooms and state budget offices.",
+    "color": "#C8881A"
+   },
+   {
+    "kicker": "Land and Legacy",
+    "body": "If the school news represents Littleton's future, the conservation news this week spoke to something deeper \u2014 the town's relationship with its own ground. Town Meeting voted to ban second-generation anticoagulant rodenticides on Littleton public property, a citizen-petition measure that passed with evident community enthusiasm. The Conservation Commission met mid-week, and the Littleton Conservation Trust's Fall 2026 newsletter arrived covering native plants, upcoming events, and the year in review. Taken together, these threads reflect a town that treats its open land not as backdrop but as responsibility. The former Nagog Hill Orchard, now known as Hopewell, continues its transition under the Conservation Trust's stewardship \u2014 one more piece of the landscape being carefully tended for the long term.",
+    "color": "#2E7D5B"
+   },
+   {
+    "kicker": "Water and Its Costs",
+    "body": "Less visible but no less significant: the Littleton Water Department has filed a federal lawsuit seeking to recover the costs of building a $20.25 million treatment plant required to remove PFAS contamination from Spectacle Pond. That figure \u2014 $20.25 million \u2014 represents a burden that the town argues should not fall on local ratepayers alone, and the lawsuit signals that Littleton intends to pursue accountability wherever it leads. The Light and Water Commissioners met this week as well. For a town that takes its land seriously, the fight to protect and pay for clean water is an extension of the same civic ethic.",
+    "color": "#2A7E8C"
+   },
+   {
+    "kicker": "Town Hall at Year's End",
+    "body": "The Select Board opened the week with its December 21 meeting, including a public hearing on a dangerous dog matter \u2014 the kind of unglamorous but necessary business that keeps a town running. The Financial Policy Working Group, which has met repeatedly through the fall and into December, continued its work, its minutes stacking up as a record of a town thinking carefully about its fiscal footing. The Affordable Housing Trust and Housing Authority Board also met in recent days, a quiet but consistent signal that housing access remains on Littleton's agenda even as the larger capital projects dominate the headlines. A public hearing on 31 Middlesex Drive before the Conservation Commission is scheduled for January 5 \u2014 the new year's first civic appointment, already on the calendar.",
+    "color": "#2C5BA6"
+   }
+  ],
+  "pull_quote": "A 64-year-old school, a named trail, a $20.25 million lawsuit: Littleton is reckoning, all at once, with what it has built and what it owes.",
+  "threads": [
+   "Watch the Conservation Commission's January 5 public hearing on 31 Middlesex Drive \u2014 the first land-use decision of 2027.",
+   "The Shaker Lane School Building Committee will keep meeting into the new year; next steps on design and community engagement are worth following closely.",
+   "The Littleton Water Department's federal PFAS lawsuit is in its early stages \u2014 any court filings or responses from defendants will signal how long and costly this fight may become."
+  ],
+  "stats": {
+   "items": 50,
+   "meetings": 3,
+   "sources": 6,
+   "deadlines": 2
+  },
+  "sources": [
+   "Town Meeting Calendar",
+   "Agenda Center",
+   "Littleton Public Schools",
+   "Littleton Community Television",
+   "Littleton Conservation Trust",
+   "Littleton Electric Light & Water"
+  ]
  }
 ]
