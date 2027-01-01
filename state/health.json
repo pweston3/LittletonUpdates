@@ -1,60 +1,60 @@
 {
   "sources": {
     "town_notify_inbox": {
-      "zero_runs": 0,
+      "zero_runs": 1,
       "last_yield": "2026-12-31T18:32:40.804619+00:00"
     },
     "lps_district_news": {
       "zero_runs": 0,
-      "last_yield": "2026-12-31T18:32:40.804651+00:00"
+      "last_yield": "2027-01-01T18:46:49.471298+00:00"
     },
     "sean_for_littleton": {
       "zero_runs": 7,
       "last_yield": "2026-06-26T20:38:04.082843+00:00"
     },
     "patch_littleton": {
-      "zero_runs": 200
+      "zero_runs": 201
     },
     "lctv_youtube": {
       "zero_runs": 0,
-      "last_yield": "2026-12-31T18:32:40.804657+00:00"
+      "last_yield": "2027-01-01T18:46:49.471302+00:00"
     },
     "reddit_sitewide": {
-      "zero_runs": 50,
+      "zero_runs": 51,
       "last_yield": "2026-11-10T18:32:30.178063+00:00"
     },
     "reddit_massachusetts": {
-      "zero_runs": 200
+      "zero_runs": 201
     },
     "conservation_trust": {
       "zero_runs": 0,
-      "last_yield": "2026-12-31T18:32:40.804664+00:00"
+      "last_yield": "2027-01-01T18:46:49.471307+00:00"
     },
     "lps_official_news": {
-      "zero_runs": 170,
+      "zero_runs": 171,
       "last_yield": "2026-07-12T12:03:21.508605+00:00"
     },
     "lelwd": {
-      "zero_runs": 1,
-      "last_yield": "2026-12-30T23:18:31.036584+00:00"
+      "zero_runs": 0,
+      "last_yield": "2027-01-01T18:46:49.471309+00:00"
     },
     "town_calendar": {
       "zero_runs": 0,
-      "last_yield": "2026-12-31T18:32:40.804640+00:00"
+      "last_yield": "2027-01-01T18:46:49.471283+00:00"
     },
     "town_agendas": {
       "zero_runs": 0,
-      "last_yield": "2026-12-31T18:32:40.804643+00:00"
+      "last_yield": "2027-01-01T18:46:49.471292+00:00"
     },
     "town_newsflash": {
       "zero_runs": 0,
-      "last_yield": "2026-12-31T18:32:40.804647+00:00"
+      "last_yield": "2027-01-01T18:46:49.471295+00:00"
     },
     "town_alerts": {
-      "zero_runs": 93,
+      "zero_runs": 94,
       "last_yield": "2026-09-27T15:34:11.795663+00:00"
     }
   },
   "alert_runs": 3,
-  "last_run": "2026-12-31T18:32:40.804668+00:00"
+  "last_run": "2027-01-01T18:46:49.471311+00:00"
 }
